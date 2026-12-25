@@ -98,7 +98,7 @@ Every answer is supported with relevant source chunks, making responses transpar
 ```bash
 git clone https://github.com/yourusername/CORE-AI.git
 
-cd CORE-AI
+cd MULTImodel-un
 ```
 
 ### Install Dependencies
