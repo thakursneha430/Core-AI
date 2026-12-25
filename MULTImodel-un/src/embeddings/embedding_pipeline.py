@@ -4,7 +4,7 @@ Embedding Pipeline
 This module generates embeddings for processed text chunks.
 """
 
-from typing import Dict, List
+from typing import Any
 
 from src.embeddings.embedding_model import EmbeddingModel
 
@@ -15,13 +15,12 @@ class EmbeddingPipeline:
     """
 
     def __init__(self):
-
         self.embedding_model = EmbeddingModel()
 
     def process(
         self,
-        chunks: List[Dict]
-    ) -> List[Dict]:
+        chunks: list[dict[str, Any]]
+    ) -> list[dict[str, Any]]:
         """
         Generate embeddings for all chunks.
 
@@ -37,9 +36,7 @@ class EmbeddingPipeline:
             for chunk in chunks
         ]
 
-        embeddings = self.embedding_model.batch_encode(
-            texts
-        )
+        embeddings = self.embedding_model.batch_encode(texts)
 
         embedded_chunks = []
 
